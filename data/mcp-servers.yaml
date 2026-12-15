@@ -39,12 +39,13 @@ servers:
       en: "CYBERBIZ"
       zh: "CYBERBIZ 電商平台"
     description:
-      en: "MCP Server for CYBERBIZ e-commerce platform, enabling storefront management, order processing, and analytics through AI agents."
-      zh: "CYBERBIZ 電商平台 MCP Server，支援透過 AI 代理進行店面管理、訂單處理與數據分析。"
-    status: coming-soon
+      en: "MCP Server for the CYBERBIZ e-commerce platform — 112 read-only AI-callable tools covering orders, customers, products, collections, promotions, branch stores, POS, stock, invoices, and content."
+      zh: "CYBERBIZ 電商平台 MCP Server — 112 個唯讀的 AI 可呼叫工具，涵蓋訂單、顧客、商品、商品分類、促銷、門市、POS、庫存、發票與內容。"
+    status: released
     category: ecommerce
     region: taiwan
     github: https://github.com/asgard-ai-platform/mcp-cyberbiz
+    tools_count: 112
     tags: [ecommerce, cyberbiz, taiwan]
     plugins: [tw-ecommerce-ops, tw-ecommerce-majordomo]
     maintainer: asgard-ai-platform
@@ -98,12 +99,13 @@ servers:
       en: "TableCheck"
       zh: "TableCheck 餐廳管理"
     description:
-      en: "MCP Server for TableCheck restaurant management platform, enabling reservation, guest management, and analytics through AI agents."
-      zh: "TableCheck 餐廳管理平台 MCP Server，支援透過 AI 代理進行訂位、客戶管理與數據分析。"
-    status: coming-soon
+      en: "MCP Server for the TableCheck restaurant platform — 84 AI-callable tools (50 read + 34 write) covering availability, bookings, CRM, POS, waitlist, sync, and messaging."
+      zh: "TableCheck 餐廳管理平台 MCP Server — 84 個 AI 可呼叫工具（50 讀 + 34 寫），涵蓋空位查詢、訂位、顧客管理、POS、候位、資料同步與訊息。"
+    status: released
     category: restaurant
     region: taiwan
     github: https://github.com/asgard-ai-platform/mcp-tablecheck
+    tools_count: 84
     tags: [restaurant, reservation, management]
     plugins: [hospitality-ops]
     maintainer: asgard-ai-platform
@@ -951,12 +953,13 @@ servers:
       en: "104 Job Bank"
       zh: "104 人力銀行"
     description:
-      en: "MCP Server for 104 Job Bank, enabling job listing management, candidate search, and recruitment analytics through AI agents."
-      zh: "104 人力銀行 MCP Server，支援透過 AI 代理進行職缺管理、人才搜尋與招募分析。"
-    status: coming-soon
+      en: "MCP Server for the public 104 Job Bank Open API — 3 AI-callable tools for OAuth2 token exchange, public job search, and the major-to-job distribution map. Published on PyPI as mcp-104-openapi."
+      zh: "104 人力銀行公開 Open API 的 MCP Server — 3 個 AI 可呼叫工具，涵蓋 OAuth2 token 換發、公開職缺搜尋與升學就業地圖。PyPI 套件名稱為 mcp-104-openapi。"
+    status: released
     category: crm
     region: taiwan
     github: https://github.com/asgard-ai-platform/mcp-104
+    tools_count: 3
     tags: [recruitment, hr, taiwan]
     upgrade_to: Odin
     plugins: [tw-startup-kit]
