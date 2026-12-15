@@ -25,10 +25,11 @@ servers:
     description:
       en: "MCP Server for 91APP omni-channel retail platform, providing unified online and offline commerce capabilities for AI agents."
       zh: "91APP 全通路零售平台 MCP Server，為 AI 代理提供線上線下整合的商務功能。"
-    status: coming-soon
+    status: released
     category: ecommerce
     region: taiwan
     github: https://github.com/asgard-ai-platform/mcp-91app
+    tools_count: 103
     tags: [ecommerce, omnichannel, taiwan]
     plugins: [tw-ecommerce-ops, tw-ecommerce-majordomo]
     maintainer: asgard-ai-platform
@@ -117,10 +118,11 @@ servers:
     description:
       en: "MCP Server for ECPay payment gateway, enabling payment processing, refund management, and transaction queries through AI agents."
       zh: "綠界科技 ECPay 金流 MCP Server，支援透過 AI 代理進行付款處理、退款管理與交易查詢。"
-    status: coming-soon
+    status: released
     category: payment
     region: taiwan
     github: https://github.com/asgard-ai-platform/mcp-ecpay
+    tools_count: 1
     tags: [payment, gateway, taiwan]
     upgrade_to: Asgard
     plugins: [tw-ecommerce-ops, tw-ecommerce-majordomo]
@@ -314,10 +316,11 @@ servers:
     description:
       en: "MCP Server for PTT bulletin board system, enabling post search, sentiment analysis, and trend monitoring through AI agents."
       zh: "PTT 批踢踢實業坊 MCP Server，支援透過 AI 代理進行文章搜尋、輿情分析與趨勢監測。"
-    status: coming-soon
+    status: released
     category: media
     region: taiwan
     github: https://github.com/asgard-ai-platform/mcp-ptt
+    tools_count: 3
     tags: [forum, sentiment, taiwan]
     upgrade_to: Heimdall
     plugins: [brand-media-pr]
@@ -330,10 +333,11 @@ servers:
     description:
       en: "MCP Server for Taiwan news aggregation, providing news search, topic tracking, and media monitoring for AI agents."
       zh: "台灣新聞聚合 MCP Server，為 AI 代理提供新聞搜尋、話題追蹤與媒體監測功能。"
-    status: coming-soon
+    status: released
     category: media
     region: taiwan
     github: https://github.com/asgard-ai-platform/mcp-tw-news
+    tools_count: 7
     tags: [news, media, taiwan]
     upgrade_to: Heimdall
     plugins: [brand-media-pr]
@@ -1033,6 +1037,7 @@ servers:
     category: data
     region: taiwan
     github: https://github.com/asgard-ai-platform/mcp-591
+    tools_count: 4
     tags: [real-estate, taiwan, listings]
     maintainer: asgard-ai-platform
 
@@ -1086,12 +1091,13 @@ servers:
       en: "Taiwan Judicial Judgments"
       zh: "台灣司法判決書"
     description:
-      en: "MCP server for searching Taiwan judicial judgments (司法院裁判書系統) — 2 AI-callable tools over Model Context Protocol"
+      en: "MCP server for searching Taiwan judicial judgments (司法院裁判書系統) — 4 AI-callable tools over Model Context Protocol"
       zh: "台灣司法院裁判書全文查詢的 MCP 伺服器，透過 Model Context Protocol (MCP) 將查詢功能暴露為 AI 可呼叫的工具。"
     status: released
     category: gov
     region: taiwan
     github: https://github.com/asgard-ai-platform/mcp-tw-judgment
+    tools_count: 4
     tags: [legal, taiwan, gov, judiciary]
     maintainer: asgard-ai-platform
 
@@ -1109,6 +1115,7 @@ servers:
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-buy123-vendor
+    tools_count: 61
     plugins: [tw-ecommerce-majordomo]
     tags: ["data", "global", "buy123", "vendor"]
     maintainer: asgard-ai-platform
@@ -1120,10 +1127,11 @@ servers:
     description:
       en: "MCP server exposing Taiwan-oriented Google Trends tools via pytrends"
       zh: "MCP Google Trends Taiwan MCP Server，提供 AI 代理透過自然語言存取相關資料與功能。"
-    status: coming-soon
+    status: released
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-google-trends-tw
+    tools_count: 5
     tags: ["data", "global", "google", "trends", "tw"]
     maintainer: asgard-ai-platform
 
@@ -1134,10 +1142,11 @@ servers:
     description:
       en: "An MCP server for Hsinchu Logistics (HCT), exposing QueryEDELNO_Json SOAP lookups over Model Context Protocol (MCP)."
       zh: "MCP HCT Logistics MCP Server，提供 AI 代理透過自然語言存取相關資料與功能。"
-    status: coming-soon
+    status: released
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-hct-logistics
+    tools_count: 1
     plugins: [tw-ecommerce-majordomo]
     tags: ["data", "global", "hct", "logistics"]
     maintainer: asgard-ai-platform
@@ -1149,10 +1158,11 @@ servers:
     description:
       en: "An MCP server for Kerry TJ logistics, exposing BLN tracing and EDI shipment submission over Model Context Protocol (MCP)."
       zh: "MCP Kerry TJ MCP Server，提供 AI 代理透過自然語言存取相關資料與功能。"
-    status: coming-soon
+    status: released
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-kerry-tj
+    tools_count: 2
     plugins: [tw-ecommerce-majordomo]
     tags: ["data", "global", "kerry", "tj"]
     maintainer: asgard-ai-platform
@@ -1178,10 +1188,11 @@ servers:
     description:
       en: "An MCP server for SF Express Open Platform, exposing OAuth2 token and std/service business gateway calls over Model Context Protocol (MCP)."
       zh: "MCP SF Express MCP Server，提供 AI 代理透過自然語言存取相關資料與功能。"
-    status: coming-soon
+    status: released
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-sf-express
+    tools_count: 4
     plugins: [tw-ecommerce-majordomo]
     tags: ["data", "global", "sf", "express"]
     maintainer: asgard-ai-platform
@@ -1207,7 +1218,7 @@ servers:
     description:
       en: "MCP Server for TDX (Transport Data eXchange, 運輸資料流通服務平臺) — Air & Maritime Transport."
       zh: "mcp-tdx-airport MCP Server，提供 AI 代理透過自然語言存取相關資料與功能。"
-    status: coming-soon
+    status: released
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-tdx-airport
@@ -1222,7 +1233,7 @@ servers:
     description:
       en: "MCP Server for TDX (Transport Data eXchange, 運輸資料流通服務平臺) — Bus & InterCity Coach."
       zh: "mcp-tdx-bus MCP Server，提供 AI 代理透過自然語言存取相關資料與功能。"
-    status: coming-soon
+    status: released
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-tdx-bus
@@ -1237,7 +1248,7 @@ servers:
     description:
       en: "MCP Server for TDX (Transport Data eXchange, 運輸資料流通服務平臺) — Meta Services (GIS / MaaS / Geocoding / Common Data / Stats / Weather / Changelog)."
       zh: "mcp-tdx-meta MCP Server，提供 AI 代理透過自然語言存取相關資料與功能。"
-    status: coming-soon
+    status: released
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-tdx-meta
@@ -1252,7 +1263,7 @@ servers:
     description:
       en: "MCP Server for TDX (Transport Data eXchange, 運輸資料流通服務平臺) — Last-Mile Mobility (Parking / Shared Bike / EV Charging)."
       zh: "mcp-tdx-mobility MCP Server，提供 AI 代理透過自然語言存取相關資料與功能。"
-    status: coming-soon
+    status: released
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-tdx-mobility
@@ -1267,7 +1278,7 @@ servers:
     description:
       en: "MCP Server for TDX (Transport Data eXchange, 運輸資料流通服務平臺) — Rail (TRA / THSR / Metro / Light Rail)."
       zh: "mcp-tdx-rail MCP Server，提供 AI 代理透過自然語言存取相關資料與功能。"
-    status: coming-soon
+    status: released
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-tdx-rail
@@ -1282,7 +1293,7 @@ servers:
     description:
       en: "MCP Server for TDX (Transport Data eXchange, 運輸資料流通服務平臺) — Tourism (POI / Restaurants / Hotels / Events)."
       zh: "mcp-tdx-tourism MCP Server，提供 AI 代理透過自然語言存取相關資料與功能。"
-    status: coming-soon
+    status: released
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-tdx-tourism
@@ -1297,7 +1308,7 @@ servers:
     description:
       en: "MCP Server for TDX (Transport Data eXchange, 運輸資料流通服務平臺) — Traffic & Road Network."
       zh: "mcp-tdx-traffic MCP Server，提供 AI 代理透過自然語言存取相關資料與功能。"
-    status: coming-soon
+    status: released
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-tdx-traffic
@@ -1347,6 +1358,7 @@ servers:
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-threads
+    tools_count: 6
     tags: ["data", "global", "threads"]
     maintainer: asgard-ai-platform
 
@@ -1391,7 +1403,7 @@ servers:
     description:
       en: "A minimal Plurk MCP server for reading your timeline and posting while you work."
       zh: "Plurk MCP Server，提供 AI 代理透過自然語言存取相關資料與功能。"
-    status: coming-soon
+    status: released
     category: communication
     region: global
     github: https://github.com/asgard-ai-platform/mcp-plurk
@@ -1410,6 +1422,7 @@ servers:
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-uofx
+    tools_count: 23
     tags: ["data", "global", "uofx"]
     maintainer: asgard-ai-platform
 
@@ -1427,6 +1440,7 @@ servers:
     category: data
     region: global
     github: https://github.com/asgard-ai-platform/mcp-uof
+    tools_count: 19
     tags: ["data", "global", "uof"]
     maintainer: asgard-ai-platform
 
